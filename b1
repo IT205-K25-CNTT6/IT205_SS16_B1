@@ -1,0 +1,16 @@
+# danh sach chan doan hien tai cua benh nhan Nguyen Van A
+patient_diagnoses = ["Sot Xuat Huyet"]
+
+def add_diagnosis(raw_diagnosis, current_list):
+    # strip() tra ve chuoi moi, phai gan lai vao bien thi moi luu duoc
+    raw_diagnosis = raw_diagnosis.strip()
+    # title() tra ve chuoi moi voi chu cai dau moi tu viet hoa, gan lai tuong tu
+    raw_diagnosis = raw_diagnosis.title()
+    # append() them nguyen ven ca cum tu vao list, khong tach tung ky tu nhu extend()
+    current_list.append(raw_diagnosis)
+    return current_list
+
+new_diagnosis = "  viEm phE QUan  "
+
+updated_diagnoses = add_diagnosis(new_diagnosis, patient_diagnoses)
+print("Ho so benh an (Cac chan doan):", updated_diagnoses)
